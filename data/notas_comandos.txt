@@ -1,0 +1,20 @@
+vamos a hacer una primera prueba de concepto de una red NERF
+concretamente de una tiny nerf,detalle importante es que Tiny NeRF 
+está en formato notebook(pynb), no en script de terminal primero lo
+ convertimos a py:
+
+
+ jupyter nbconvert --to script tiny_nerf.ipynb
+
+
+ Pasos para iniciar la red debemos tener instalado python 3.7 + tensorflow 1.5 como minimo
+
+ 1.activamos un entorno de nerf(es decir se indica que se usa python y tensowflow):
+
+ conda activate nerf
+
+2. ejecutamos el script de python de la tiny nerf ya convertido
+nota: el script ha de ser modificado para adaptarlo a la ejecucion en terminal y no en notebook
+
+python tiny_nerf.py
+ 
